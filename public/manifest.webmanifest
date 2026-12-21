@@ -1,0 +1,12 @@
+{
+  "name": "MRA GYM",
+  "short_name": "MRA GYM",
+  "description": "ARISE. TRAIN. EVOLVE. — MRA Studio",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#03060E",
+  "theme_color": "#03060E",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

@@ -1,0 +1,1929 @@
+{
+  "version": "7.0",
+  "totalExercises": 160,
+  "completedExerciseVisualAssets": 0,
+  "status": "pending-reviewed-assets",
+  "note": "No individual photo/3D exercise assets were supplied or generated in this package. Existing SVG exercise illustrations remain the runtime fallback until reviewed local assets are added.",
+  "exercises": [
+    {
+      "exerciseId": "ex-chest-01-barbell-bench-",
+      "name": "Barbell Bench Press",
+      "category": "Chest",
+      "images": {
+        "start": "/assets/workouts/ex-chest-01-barbell-bench-/start.webp",
+        "movement": "/assets/workouts/ex-chest-01-barbell-bench-/movement.webp",
+        "finish": "/assets/workouts/ex-chest-01-barbell-bench-/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Barbell Bench Press",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-chest-02-incline-barbel",
+      "name": "Incline Barbell Bench Press",
+      "category": "Chest",
+      "images": {
+        "start": "/assets/workouts/ex-chest-02-incline-barbel/start.webp",
+        "movement": "/assets/workouts/ex-chest-02-incline-barbel/movement.webp",
+        "finish": "/assets/workouts/ex-chest-02-incline-barbel/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Incline Barbell Bench Press",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-chest-03-decline-barbel",
+      "name": "Decline Barbell Bench Press",
+      "category": "Chest",
+      "images": {
+        "start": "/assets/workouts/ex-chest-03-decline-barbel/start.webp",
+        "movement": "/assets/workouts/ex-chest-03-decline-barbel/movement.webp",
+        "finish": "/assets/workouts/ex-chest-03-decline-barbel/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Decline Barbell Bench Press",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-chest-04-dumbbell-bench",
+      "name": "Dumbbell Bench Press",
+      "category": "Chest",
+      "images": {
+        "start": "/assets/workouts/ex-chest-04-dumbbell-bench/start.webp",
+        "movement": "/assets/workouts/ex-chest-04-dumbbell-bench/movement.webp",
+        "finish": "/assets/workouts/ex-chest-04-dumbbell-bench/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Dumbbell Bench Press",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-chest-05-incline-dumbbe",
+      "name": "Incline Dumbbell Press",
+      "category": "Chest",
+      "images": {
+        "start": "/assets/workouts/ex-chest-05-incline-dumbbe/start.webp",
+        "movement": "/assets/workouts/ex-chest-05-incline-dumbbe/movement.webp",
+        "finish": "/assets/workouts/ex-chest-05-incline-dumbbe/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Incline Dumbbell Press",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-chest-06-decline-dumbbe",
+      "name": "Decline Dumbbell Press",
+      "category": "Chest",
+      "images": {
+        "start": "/assets/workouts/ex-chest-06-decline-dumbbe/start.webp",
+        "movement": "/assets/workouts/ex-chest-06-decline-dumbbe/movement.webp",
+        "finish": "/assets/workouts/ex-chest-06-decline-dumbbe/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Decline Dumbbell Press",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-chest-07-dumbbell-chest",
+      "name": "Dumbbell Chest Fly",
+      "category": "Chest",
+      "images": {
+        "start": "/assets/workouts/ex-chest-07-dumbbell-chest/start.webp",
+        "movement": "/assets/workouts/ex-chest-07-dumbbell-chest/movement.webp",
+        "finish": "/assets/workouts/ex-chest-07-dumbbell-chest/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Dumbbell Chest Fly",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-chest-08-incline-dumbbe",
+      "name": "Incline Dumbbell Fly",
+      "category": "Chest",
+      "images": {
+        "start": "/assets/workouts/ex-chest-08-incline-dumbbe/start.webp",
+        "movement": "/assets/workouts/ex-chest-08-incline-dumbbe/movement.webp",
+        "finish": "/assets/workouts/ex-chest-08-incline-dumbbe/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Incline Dumbbell Fly",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-chest-09-cable-chest-fl",
+      "name": "Cable Chest Fly",
+      "category": "Chest",
+      "images": {
+        "start": "/assets/workouts/ex-chest-09-cable-chest-fl/start.webp",
+        "movement": "/assets/workouts/ex-chest-09-cable-chest-fl/movement.webp",
+        "finish": "/assets/workouts/ex-chest-09-cable-chest-fl/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Cable Chest Fly",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-chest-10-low-to-high-ca",
+      "name": "Low-to-High Cable Fly",
+      "category": "Chest",
+      "images": {
+        "start": "/assets/workouts/ex-chest-10-low-to-high-ca/start.webp",
+        "movement": "/assets/workouts/ex-chest-10-low-to-high-ca/movement.webp",
+        "finish": "/assets/workouts/ex-chest-10-low-to-high-ca/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Low-to-High Cable Fly",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-chest-11-high-to-low-ca",
+      "name": "High-to-Low Cable Fly",
+      "category": "Chest",
+      "images": {
+        "start": "/assets/workouts/ex-chest-11-high-to-low-ca/start.webp",
+        "movement": "/assets/workouts/ex-chest-11-high-to-low-ca/movement.webp",
+        "finish": "/assets/workouts/ex-chest-11-high-to-low-ca/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan High-to-Low Cable Fly",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-chest-12-push-up",
+      "name": "Push-Up",
+      "category": "Chest",
+      "images": {
+        "start": "/assets/workouts/ex-chest-12-push-up/start.webp",
+        "movement": "/assets/workouts/ex-chest-12-push-up/movement.webp",
+        "finish": "/assets/workouts/ex-chest-12-push-up/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Push-Up",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-chest-13-incline-push-u",
+      "name": "Incline Push-Up",
+      "category": "Chest",
+      "images": {
+        "start": "/assets/workouts/ex-chest-13-incline-push-u/start.webp",
+        "movement": "/assets/workouts/ex-chest-13-incline-push-u/movement.webp",
+        "finish": "/assets/workouts/ex-chest-13-incline-push-u/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Incline Push-Up",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-chest-14-decline-push-u",
+      "name": "Decline Push-Up",
+      "category": "Chest",
+      "images": {
+        "start": "/assets/workouts/ex-chest-14-decline-push-u/start.webp",
+        "movement": "/assets/workouts/ex-chest-14-decline-push-u/movement.webp",
+        "finish": "/assets/workouts/ex-chest-14-decline-push-u/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Decline Push-Up",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-chest-15-diamond-push-u",
+      "name": "Diamond Push-Up",
+      "category": "Chest",
+      "images": {
+        "start": "/assets/workouts/ex-chest-15-diamond-push-u/start.webp",
+        "movement": "/assets/workouts/ex-chest-15-diamond-push-u/movement.webp",
+        "finish": "/assets/workouts/ex-chest-15-diamond-push-u/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Diamond Push-Up",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-chest-16-wide-grip-push",
+      "name": "Wide-Grip Push-Up",
+      "category": "Chest",
+      "images": {
+        "start": "/assets/workouts/ex-chest-16-wide-grip-push/start.webp",
+        "movement": "/assets/workouts/ex-chest-16-wide-grip-push/movement.webp",
+        "finish": "/assets/workouts/ex-chest-16-wide-grip-push/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Wide-Grip Push-Up",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-chest-17-chest-press-ma",
+      "name": "Chest Press Machine",
+      "category": "Chest",
+      "images": {
+        "start": "/assets/workouts/ex-chest-17-chest-press-ma/start.webp",
+        "movement": "/assets/workouts/ex-chest-17-chest-press-ma/movement.webp",
+        "finish": "/assets/workouts/ex-chest-17-chest-press-ma/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Chest Press Machine",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-chest-18-pec-deck-machi",
+      "name": "Pec Deck Machine Fly",
+      "category": "Chest",
+      "images": {
+        "start": "/assets/workouts/ex-chest-18-pec-deck-machi/start.webp",
+        "movement": "/assets/workouts/ex-chest-18-pec-deck-machi/movement.webp",
+        "finish": "/assets/workouts/ex-chest-18-pec-deck-machi/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Pec Deck Machine Fly",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-chest-19-dumbbell-squee",
+      "name": "Dumbbell Squeeze Press",
+      "category": "Chest",
+      "images": {
+        "start": "/assets/workouts/ex-chest-19-dumbbell-squee/start.webp",
+        "movement": "/assets/workouts/ex-chest-19-dumbbell-squee/movement.webp",
+        "finish": "/assets/workouts/ex-chest-19-dumbbell-squee/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Dumbbell Squeeze Press",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-chest-20-resistance-ban",
+      "name": "Resistance Band Chest Press",
+      "category": "Chest",
+      "images": {
+        "start": "/assets/workouts/ex-chest-20-resistance-ban/start.webp",
+        "movement": "/assets/workouts/ex-chest-20-resistance-ban/movement.webp",
+        "finish": "/assets/workouts/ex-chest-20-resistance-ban/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Resistance Band Chest Press",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-back-01-lat-pulldown",
+      "name": "Lat Pulldown",
+      "category": "Back",
+      "images": {
+        "start": "/assets/workouts/ex-back-01-lat-pulldown/start.webp",
+        "movement": "/assets/workouts/ex-back-01-lat-pulldown/movement.webp",
+        "finish": "/assets/workouts/ex-back-01-lat-pulldown/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Lat Pulldown",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-back-02-wide-grip-lat-",
+      "name": "Wide-Grip Lat Pulldown",
+      "category": "Back",
+      "images": {
+        "start": "/assets/workouts/ex-back-02-wide-grip-lat-/start.webp",
+        "movement": "/assets/workouts/ex-back-02-wide-grip-lat-/movement.webp",
+        "finish": "/assets/workouts/ex-back-02-wide-grip-lat-/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Wide-Grip Lat Pulldown",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-back-03-close-grip-lat",
+      "name": "Close-Grip Lat Pulldown",
+      "category": "Back",
+      "images": {
+        "start": "/assets/workouts/ex-back-03-close-grip-lat/start.webp",
+        "movement": "/assets/workouts/ex-back-03-close-grip-lat/movement.webp",
+        "finish": "/assets/workouts/ex-back-03-close-grip-lat/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Close-Grip Lat Pulldown",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-back-04-seated-cable-r",
+      "name": "Seated Cable Row",
+      "category": "Back",
+      "images": {
+        "start": "/assets/workouts/ex-back-04-seated-cable-r/start.webp",
+        "movement": "/assets/workouts/ex-back-04-seated-cable-r/movement.webp",
+        "finish": "/assets/workouts/ex-back-04-seated-cable-r/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Seated Cable Row",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-back-05-chest-supporte",
+      "name": "Chest-Supported Machine Row",
+      "category": "Back",
+      "images": {
+        "start": "/assets/workouts/ex-back-05-chest-supporte/start.webp",
+        "movement": "/assets/workouts/ex-back-05-chest-supporte/movement.webp",
+        "finish": "/assets/workouts/ex-back-05-chest-supporte/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Chest-Supported Machine Row",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-back-06-one-arm-dumbbe",
+      "name": "One-Arm Dumbbell Row",
+      "category": "Back",
+      "images": {
+        "start": "/assets/workouts/ex-back-06-one-arm-dumbbe/start.webp",
+        "movement": "/assets/workouts/ex-back-06-one-arm-dumbbe/movement.webp",
+        "finish": "/assets/workouts/ex-back-06-one-arm-dumbbe/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan One-Arm Dumbbell Row",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-back-07-bent-over-dumb",
+      "name": "Bent-Over Dumbbell Row",
+      "category": "Back",
+      "images": {
+        "start": "/assets/workouts/ex-back-07-bent-over-dumb/start.webp",
+        "movement": "/assets/workouts/ex-back-07-bent-over-dumb/movement.webp",
+        "finish": "/assets/workouts/ex-back-07-bent-over-dumb/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Bent-Over Dumbbell Row",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-back-08-barbell-bent-o",
+      "name": "Barbell Bent-Over Row",
+      "category": "Back",
+      "images": {
+        "start": "/assets/workouts/ex-back-08-barbell-bent-o/start.webp",
+        "movement": "/assets/workouts/ex-back-08-barbell-bent-o/movement.webp",
+        "finish": "/assets/workouts/ex-back-08-barbell-bent-o/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Barbell Bent-Over Row",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-back-09-assisted-pull-",
+      "name": "Assisted Pull-Up",
+      "category": "Back",
+      "images": {
+        "start": "/assets/workouts/ex-back-09-assisted-pull-/start.webp",
+        "movement": "/assets/workouts/ex-back-09-assisted-pull-/movement.webp",
+        "finish": "/assets/workouts/ex-back-09-assisted-pull-/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Assisted Pull-Up",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-back-10-pull-up",
+      "name": "Pull-Up",
+      "category": "Back",
+      "images": {
+        "start": "/assets/workouts/ex-back-10-pull-up/start.webp",
+        "movement": "/assets/workouts/ex-back-10-pull-up/movement.webp",
+        "finish": "/assets/workouts/ex-back-10-pull-up/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Pull-Up",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-back-11-chin-up",
+      "name": "Chin-Up",
+      "category": "Back",
+      "images": {
+        "start": "/assets/workouts/ex-back-11-chin-up/start.webp",
+        "movement": "/assets/workouts/ex-back-11-chin-up/movement.webp",
+        "finish": "/assets/workouts/ex-back-11-chin-up/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Chin-Up",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-back-12-straight-arm-c",
+      "name": "Straight-Arm Cable Pulldown",
+      "category": "Back",
+      "images": {
+        "start": "/assets/workouts/ex-back-12-straight-arm-c/start.webp",
+        "movement": "/assets/workouts/ex-back-12-straight-arm-c/movement.webp",
+        "finish": "/assets/workouts/ex-back-12-straight-arm-c/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Straight-Arm Cable Pulldown",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-back-13-reverse-grip-c",
+      "name": "Reverse-Grip Cable Row",
+      "category": "Back",
+      "images": {
+        "start": "/assets/workouts/ex-back-13-reverse-grip-c/start.webp",
+        "movement": "/assets/workouts/ex-back-13-reverse-grip-c/movement.webp",
+        "finish": "/assets/workouts/ex-back-13-reverse-grip-c/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Reverse-Grip Cable Row",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-back-14-machine-high-r",
+      "name": "Machine High Row",
+      "category": "Back",
+      "images": {
+        "start": "/assets/workouts/ex-back-14-machine-high-r/start.webp",
+        "movement": "/assets/workouts/ex-back-14-machine-high-r/movement.webp",
+        "finish": "/assets/workouts/ex-back-14-machine-high-r/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Machine High Row",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-back-15-back-extension",
+      "name": "Back Extension",
+      "category": "Back",
+      "images": {
+        "start": "/assets/workouts/ex-back-15-back-extension/start.webp",
+        "movement": "/assets/workouts/ex-back-15-back-extension/movement.webp",
+        "finish": "/assets/workouts/ex-back-15-back-extension/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Back Extension",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-back-16-superman-hold",
+      "name": "Superman Hold",
+      "category": "Back",
+      "images": {
+        "start": "/assets/workouts/ex-back-16-superman-hold/start.webp",
+        "movement": "/assets/workouts/ex-back-16-superman-hold/movement.webp",
+        "finish": "/assets/workouts/ex-back-16-superman-hold/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Superman Hold",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-back-17-inverted-body-",
+      "name": "Inverted Body Row",
+      "category": "Back",
+      "images": {
+        "start": "/assets/workouts/ex-back-17-inverted-body-/start.webp",
+        "movement": "/assets/workouts/ex-back-17-inverted-body-/movement.webp",
+        "finish": "/assets/workouts/ex-back-17-inverted-body-/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Inverted Body Row",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-back-18-t-bar-row",
+      "name": "T-Bar Row",
+      "category": "Back",
+      "images": {
+        "start": "/assets/workouts/ex-back-18-t-bar-row/start.webp",
+        "movement": "/assets/workouts/ex-back-18-t-bar-row/movement.webp",
+        "finish": "/assets/workouts/ex-back-18-t-bar-row/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan T-Bar Row",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-back-19-resistance-ban",
+      "name": "Resistance Band Seated Row",
+      "category": "Back",
+      "images": {
+        "start": "/assets/workouts/ex-back-19-resistance-ban/start.webp",
+        "movement": "/assets/workouts/ex-back-19-resistance-ban/movement.webp",
+        "finish": "/assets/workouts/ex-back-19-resistance-ban/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Resistance Band Seated Row",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-back-20-scapular-pull-",
+      "name": "Scapular Pull-Up",
+      "category": "Back",
+      "images": {
+        "start": "/assets/workouts/ex-back-20-scapular-pull-/start.webp",
+        "movement": "/assets/workouts/ex-back-20-scapular-pull-/movement.webp",
+        "finish": "/assets/workouts/ex-back-20-scapular-pull-/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Scapular Pull-Up",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-shoulder-01-seated-dumbbel",
+      "name": "Seated Dumbbell Shoulder Press",
+      "category": "Shoulder",
+      "images": {
+        "start": "/assets/workouts/ex-shoulder-01-seated-dumbbel/start.webp",
+        "movement": "/assets/workouts/ex-shoulder-01-seated-dumbbel/movement.webp",
+        "finish": "/assets/workouts/ex-shoulder-01-seated-dumbbel/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Seated Dumbbell Shoulder Press",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-shoulder-02-standing-dumbb",
+      "name": "Standing Dumbbell Shoulder Press",
+      "category": "Shoulder",
+      "images": {
+        "start": "/assets/workouts/ex-shoulder-02-standing-dumbb/start.webp",
+        "movement": "/assets/workouts/ex-shoulder-02-standing-dumbb/movement.webp",
+        "finish": "/assets/workouts/ex-shoulder-02-standing-dumbb/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Standing Dumbbell Shoulder Press",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-shoulder-03-overhead-barbe",
+      "name": "Overhead Barbell Press",
+      "category": "Shoulder",
+      "images": {
+        "start": "/assets/workouts/ex-shoulder-03-overhead-barbe/start.webp",
+        "movement": "/assets/workouts/ex-shoulder-03-overhead-barbe/movement.webp",
+        "finish": "/assets/workouts/ex-shoulder-03-overhead-barbe/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Overhead Barbell Press",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-shoulder-04-machine-should",
+      "name": "Machine Shoulder Press",
+      "category": "Shoulder",
+      "images": {
+        "start": "/assets/workouts/ex-shoulder-04-machine-should/start.webp",
+        "movement": "/assets/workouts/ex-shoulder-04-machine-should/movement.webp",
+        "finish": "/assets/workouts/ex-shoulder-04-machine-should/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Machine Shoulder Press",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-shoulder-05-arnold-press",
+      "name": "Arnold Press",
+      "category": "Shoulder",
+      "images": {
+        "start": "/assets/workouts/ex-shoulder-05-arnold-press/start.webp",
+        "movement": "/assets/workouts/ex-shoulder-05-arnold-press/movement.webp",
+        "finish": "/assets/workouts/ex-shoulder-05-arnold-press/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Arnold Press",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-shoulder-06-dumbbell-later",
+      "name": "Dumbbell Lateral Raise",
+      "category": "Shoulder",
+      "images": {
+        "start": "/assets/workouts/ex-shoulder-06-dumbbell-later/start.webp",
+        "movement": "/assets/workouts/ex-shoulder-06-dumbbell-later/movement.webp",
+        "finish": "/assets/workouts/ex-shoulder-06-dumbbell-later/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Dumbbell Lateral Raise",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-shoulder-07-cable-lateral-",
+      "name": "Cable Lateral Raise",
+      "category": "Shoulder",
+      "images": {
+        "start": "/assets/workouts/ex-shoulder-07-cable-lateral-/start.webp",
+        "movement": "/assets/workouts/ex-shoulder-07-cable-lateral-/movement.webp",
+        "finish": "/assets/workouts/ex-shoulder-07-cable-lateral-/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Cable Lateral Raise",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-shoulder-08-machine-latera",
+      "name": "Machine Lateral Raise",
+      "category": "Shoulder",
+      "images": {
+        "start": "/assets/workouts/ex-shoulder-08-machine-latera/start.webp",
+        "movement": "/assets/workouts/ex-shoulder-08-machine-latera/movement.webp",
+        "finish": "/assets/workouts/ex-shoulder-08-machine-latera/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Machine Lateral Raise",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-shoulder-09-front-dumbbell",
+      "name": "Front Dumbbell Raise",
+      "category": "Shoulder",
+      "images": {
+        "start": "/assets/workouts/ex-shoulder-09-front-dumbbell/start.webp",
+        "movement": "/assets/workouts/ex-shoulder-09-front-dumbbell/movement.webp",
+        "finish": "/assets/workouts/ex-shoulder-09-front-dumbbell/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Front Dumbbell Raise",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-shoulder-10-cable-front-ra",
+      "name": "Cable Front Raise",
+      "category": "Shoulder",
+      "images": {
+        "start": "/assets/workouts/ex-shoulder-10-cable-front-ra/start.webp",
+        "movement": "/assets/workouts/ex-shoulder-10-cable-front-ra/movement.webp",
+        "finish": "/assets/workouts/ex-shoulder-10-cable-front-ra/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Cable Front Raise",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-shoulder-11-reverse-dumbbe",
+      "name": "Reverse Dumbbell Fly",
+      "category": "Shoulder",
+      "images": {
+        "start": "/assets/workouts/ex-shoulder-11-reverse-dumbbe/start.webp",
+        "movement": "/assets/workouts/ex-shoulder-11-reverse-dumbbe/movement.webp",
+        "finish": "/assets/workouts/ex-shoulder-11-reverse-dumbbe/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Reverse Dumbbell Fly",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-shoulder-12-reverse-pec-de",
+      "name": "Reverse Pec Deck",
+      "category": "Shoulder",
+      "images": {
+        "start": "/assets/workouts/ex-shoulder-12-reverse-pec-de/start.webp",
+        "movement": "/assets/workouts/ex-shoulder-12-reverse-pec-de/movement.webp",
+        "finish": "/assets/workouts/ex-shoulder-12-reverse-pec-de/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Reverse Pec Deck",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-shoulder-13-face-pull",
+      "name": "Face Pull",
+      "category": "Shoulder",
+      "images": {
+        "start": "/assets/workouts/ex-shoulder-13-face-pull/start.webp",
+        "movement": "/assets/workouts/ex-shoulder-13-face-pull/movement.webp",
+        "finish": "/assets/workouts/ex-shoulder-13-face-pull/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Face Pull",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-shoulder-14-cable-rear-del",
+      "name": "Cable Rear Delt Fly",
+      "category": "Shoulder",
+      "images": {
+        "start": "/assets/workouts/ex-shoulder-14-cable-rear-del/start.webp",
+        "movement": "/assets/workouts/ex-shoulder-14-cable-rear-del/movement.webp",
+        "finish": "/assets/workouts/ex-shoulder-14-cable-rear-del/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Cable Rear Delt Fly",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-shoulder-15-landmine-press",
+      "name": "Landmine Press",
+      "category": "Shoulder",
+      "images": {
+        "start": "/assets/workouts/ex-shoulder-15-landmine-press/start.webp",
+        "movement": "/assets/workouts/ex-shoulder-15-landmine-press/movement.webp",
+        "finish": "/assets/workouts/ex-shoulder-15-landmine-press/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Landmine Press",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-shoulder-16-dumbbell-shrug",
+      "name": "Dumbbell Shrug",
+      "category": "Shoulder",
+      "images": {
+        "start": "/assets/workouts/ex-shoulder-16-dumbbell-shrug/start.webp",
+        "movement": "/assets/workouts/ex-shoulder-16-dumbbell-shrug/movement.webp",
+        "finish": "/assets/workouts/ex-shoulder-16-dumbbell-shrug/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Dumbbell Shrug",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-shoulder-17-resistance-ban",
+      "name": "Resistance Band Pull-Apart",
+      "category": "Shoulder",
+      "images": {
+        "start": "/assets/workouts/ex-shoulder-17-resistance-ban/start.webp",
+        "movement": "/assets/workouts/ex-shoulder-17-resistance-ban/movement.webp",
+        "finish": "/assets/workouts/ex-shoulder-17-resistance-ban/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Resistance Band Pull-Apart",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-shoulder-18-pike-push-up",
+      "name": "Pike Push-Up",
+      "category": "Shoulder",
+      "images": {
+        "start": "/assets/workouts/ex-shoulder-18-pike-push-up/start.webp",
+        "movement": "/assets/workouts/ex-shoulder-18-pike-push-up/movement.webp",
+        "finish": "/assets/workouts/ex-shoulder-18-pike-push-up/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Pike Push-Up",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-shoulder-19-leaning-latera",
+      "name": "Leaning Lateral Raise",
+      "category": "Shoulder",
+      "images": {
+        "start": "/assets/workouts/ex-shoulder-19-leaning-latera/start.webp",
+        "movement": "/assets/workouts/ex-shoulder-19-leaning-latera/movement.webp",
+        "finish": "/assets/workouts/ex-shoulder-19-leaning-latera/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Leaning Lateral Raise",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-shoulder-20-y-t-w-scapular",
+      "name": "Y-T-W Scapular Raise",
+      "category": "Shoulder",
+      "images": {
+        "start": "/assets/workouts/ex-shoulder-20-y-t-w-scapular/start.webp",
+        "movement": "/assets/workouts/ex-shoulder-20-y-t-w-scapular/movement.webp",
+        "finish": "/assets/workouts/ex-shoulder-20-y-t-w-scapular/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Y-T-W Scapular Raise",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-arms-01-dumbbell-bicep",
+      "name": "Dumbbell Biceps Curl",
+      "category": "Arms",
+      "images": {
+        "start": "/assets/workouts/ex-arms-01-dumbbell-bicep/start.webp",
+        "movement": "/assets/workouts/ex-arms-01-dumbbell-bicep/movement.webp",
+        "finish": "/assets/workouts/ex-arms-01-dumbbell-bicep/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Dumbbell Biceps Curl",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-arms-02-alternating-du",
+      "name": "Alternating Dumbbell Curl",
+      "category": "Arms",
+      "images": {
+        "start": "/assets/workouts/ex-arms-02-alternating-du/start.webp",
+        "movement": "/assets/workouts/ex-arms-02-alternating-du/movement.webp",
+        "finish": "/assets/workouts/ex-arms-02-alternating-du/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Alternating Dumbbell Curl",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-arms-03-hammer-curl",
+      "name": "Hammer Curl",
+      "category": "Arms",
+      "images": {
+        "start": "/assets/workouts/ex-arms-03-hammer-curl/start.webp",
+        "movement": "/assets/workouts/ex-arms-03-hammer-curl/movement.webp",
+        "finish": "/assets/workouts/ex-arms-03-hammer-curl/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Hammer Curl",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-arms-04-incline-dumbbe",
+      "name": "Incline Dumbbell Curl",
+      "category": "Arms",
+      "images": {
+        "start": "/assets/workouts/ex-arms-04-incline-dumbbe/start.webp",
+        "movement": "/assets/workouts/ex-arms-04-incline-dumbbe/movement.webp",
+        "finish": "/assets/workouts/ex-arms-04-incline-dumbbe/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Incline Dumbbell Curl",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-arms-05-concentration-",
+      "name": "Concentration Curl",
+      "category": "Arms",
+      "images": {
+        "start": "/assets/workouts/ex-arms-05-concentration-/start.webp",
+        "movement": "/assets/workouts/ex-arms-05-concentration-/movement.webp",
+        "finish": "/assets/workouts/ex-arms-05-concentration-/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Concentration Curl",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-arms-06-preacher-curl-",
+      "name": "Preacher Curl Machine",
+      "category": "Arms",
+      "images": {
+        "start": "/assets/workouts/ex-arms-06-preacher-curl-/start.webp",
+        "movement": "/assets/workouts/ex-arms-06-preacher-curl-/movement.webp",
+        "finish": "/assets/workouts/ex-arms-06-preacher-curl-/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Preacher Curl Machine",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-arms-07-ez-bar-curl",
+      "name": "EZ-Bar Curl",
+      "category": "Arms",
+      "images": {
+        "start": "/assets/workouts/ex-arms-07-ez-bar-curl/start.webp",
+        "movement": "/assets/workouts/ex-arms-07-ez-bar-curl/movement.webp",
+        "finish": "/assets/workouts/ex-arms-07-ez-bar-curl/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan EZ-Bar Curl",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-arms-08-cable-biceps-c",
+      "name": "Cable Biceps Curl",
+      "category": "Arms",
+      "images": {
+        "start": "/assets/workouts/ex-arms-08-cable-biceps-c/start.webp",
+        "movement": "/assets/workouts/ex-arms-08-cable-biceps-c/movement.webp",
+        "finish": "/assets/workouts/ex-arms-08-cable-biceps-c/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Cable Biceps Curl",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-arms-09-reverse-ez-bar",
+      "name": "Reverse EZ-Bar Curl",
+      "category": "Arms",
+      "images": {
+        "start": "/assets/workouts/ex-arms-09-reverse-ez-bar/start.webp",
+        "movement": "/assets/workouts/ex-arms-09-reverse-ez-bar/movement.webp",
+        "finish": "/assets/workouts/ex-arms-09-reverse-ez-bar/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Reverse EZ-Bar Curl",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-arms-10-zottman-curl",
+      "name": "Zottman Curl",
+      "category": "Arms",
+      "images": {
+        "start": "/assets/workouts/ex-arms-10-zottman-curl/start.webp",
+        "movement": "/assets/workouts/ex-arms-10-zottman-curl/movement.webp",
+        "finish": "/assets/workouts/ex-arms-10-zottman-curl/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Zottman Curl",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-arms-11-triceps-rope-p",
+      "name": "Triceps Rope Pushdown",
+      "category": "Arms",
+      "images": {
+        "start": "/assets/workouts/ex-arms-11-triceps-rope-p/start.webp",
+        "movement": "/assets/workouts/ex-arms-11-triceps-rope-p/movement.webp",
+        "finish": "/assets/workouts/ex-arms-11-triceps-rope-p/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Triceps Rope Pushdown",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-arms-12-straight-bar-t",
+      "name": "Straight-Bar Triceps Pushdown",
+      "category": "Arms",
+      "images": {
+        "start": "/assets/workouts/ex-arms-12-straight-bar-t/start.webp",
+        "movement": "/assets/workouts/ex-arms-12-straight-bar-t/movement.webp",
+        "finish": "/assets/workouts/ex-arms-12-straight-bar-t/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Straight-Bar Triceps Pushdown",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-arms-13-overhead-cable",
+      "name": "Overhead Cable Triceps Extension",
+      "category": "Arms",
+      "images": {
+        "start": "/assets/workouts/ex-arms-13-overhead-cable/start.webp",
+        "movement": "/assets/workouts/ex-arms-13-overhead-cable/movement.webp",
+        "finish": "/assets/workouts/ex-arms-13-overhead-cable/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Overhead Cable Triceps Extension",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-arms-14-dumbbell-overh",
+      "name": "Dumbbell Overhead Triceps Extension",
+      "category": "Arms",
+      "images": {
+        "start": "/assets/workouts/ex-arms-14-dumbbell-overh/start.webp",
+        "movement": "/assets/workouts/ex-arms-14-dumbbell-overh/movement.webp",
+        "finish": "/assets/workouts/ex-arms-14-dumbbell-overh/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Dumbbell Overhead Triceps Extension",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-arms-15-lying-dumbbell",
+      "name": "Lying Dumbbell Skull Crusher",
+      "category": "Arms",
+      "images": {
+        "start": "/assets/workouts/ex-arms-15-lying-dumbbell/start.webp",
+        "movement": "/assets/workouts/ex-arms-15-lying-dumbbell/movement.webp",
+        "finish": "/assets/workouts/ex-arms-15-lying-dumbbell/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Lying Dumbbell Skull Crusher",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-arms-16-triceps-kickba",
+      "name": "Triceps Kickback",
+      "category": "Arms",
+      "images": {
+        "start": "/assets/workouts/ex-arms-16-triceps-kickba/start.webp",
+        "movement": "/assets/workouts/ex-arms-16-triceps-kickba/movement.webp",
+        "finish": "/assets/workouts/ex-arms-16-triceps-kickba/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Triceps Kickback",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-arms-17-close-grip-pus",
+      "name": "Close-Grip Push-Up",
+      "category": "Arms",
+      "images": {
+        "start": "/assets/workouts/ex-arms-17-close-grip-pus/start.webp",
+        "movement": "/assets/workouts/ex-arms-17-close-grip-pus/movement.webp",
+        "finish": "/assets/workouts/ex-arms-17-close-grip-pus/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Close-Grip Push-Up",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-arms-18-bench-triceps-",
+      "name": "Bench Triceps Dip",
+      "category": "Arms",
+      "images": {
+        "start": "/assets/workouts/ex-arms-18-bench-triceps-/start.webp",
+        "movement": "/assets/workouts/ex-arms-18-bench-triceps-/movement.webp",
+        "finish": "/assets/workouts/ex-arms-18-bench-triceps-/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Bench Triceps Dip",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-arms-19-assisted-trice",
+      "name": "Assisted Triceps Dip",
+      "category": "Arms",
+      "images": {
+        "start": "/assets/workouts/ex-arms-19-assisted-trice/start.webp",
+        "movement": "/assets/workouts/ex-arms-19-assisted-trice/movement.webp",
+        "finish": "/assets/workouts/ex-arms-19-assisted-trice/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Assisted Triceps Dip",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-arms-20-wrist-curl-ext",
+      "name": "Wrist Curl & Extension",
+      "category": "Arms",
+      "images": {
+        "start": "/assets/workouts/ex-arms-20-wrist-curl-ext/start.webp",
+        "movement": "/assets/workouts/ex-arms-20-wrist-curl-ext/movement.webp",
+        "finish": "/assets/workouts/ex-arms-20-wrist-curl-ext/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Wrist Curl & Extension",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-legs-01-bodyweight-squ",
+      "name": "Bodyweight Squat",
+      "category": "Legs",
+      "images": {
+        "start": "/assets/workouts/ex-legs-01-bodyweight-squ/start.webp",
+        "movement": "/assets/workouts/ex-legs-01-bodyweight-squ/movement.webp",
+        "finish": "/assets/workouts/ex-legs-01-bodyweight-squ/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Bodyweight Squat",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-legs-02-goblet-squat",
+      "name": "Goblet Squat",
+      "category": "Legs",
+      "images": {
+        "start": "/assets/workouts/ex-legs-02-goblet-squat/start.webp",
+        "movement": "/assets/workouts/ex-legs-02-goblet-squat/movement.webp",
+        "finish": "/assets/workouts/ex-legs-02-goblet-squat/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Goblet Squat",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-legs-03-barbell-back-s",
+      "name": "Barbell Back Squat",
+      "category": "Legs",
+      "images": {
+        "start": "/assets/workouts/ex-legs-03-barbell-back-s/start.webp",
+        "movement": "/assets/workouts/ex-legs-03-barbell-back-s/movement.webp",
+        "finish": "/assets/workouts/ex-legs-03-barbell-back-s/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Barbell Back Squat",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-legs-04-barbell-front-",
+      "name": "Barbell Front Squat",
+      "category": "Legs",
+      "images": {
+        "start": "/assets/workouts/ex-legs-04-barbell-front-/start.webp",
+        "movement": "/assets/workouts/ex-legs-04-barbell-front-/movement.webp",
+        "finish": "/assets/workouts/ex-legs-04-barbell-front-/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Barbell Front Squat",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-legs-05-bulgarian-spli",
+      "name": "Bulgarian Split Squat",
+      "category": "Legs",
+      "images": {
+        "start": "/assets/workouts/ex-legs-05-bulgarian-spli/start.webp",
+        "movement": "/assets/workouts/ex-legs-05-bulgarian-spli/movement.webp",
+        "finish": "/assets/workouts/ex-legs-05-bulgarian-spli/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Bulgarian Split Squat",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-legs-06-sumo-dumbbell-",
+      "name": "Sumo Dumbbell Squat",
+      "category": "Legs",
+      "images": {
+        "start": "/assets/workouts/ex-legs-06-sumo-dumbbell-/start.webp",
+        "movement": "/assets/workouts/ex-legs-06-sumo-dumbbell-/movement.webp",
+        "finish": "/assets/workouts/ex-legs-06-sumo-dumbbell-/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Sumo Dumbbell Squat",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-legs-07-wall-sit",
+      "name": "Wall Sit",
+      "category": "Legs",
+      "images": {
+        "start": "/assets/workouts/ex-legs-07-wall-sit/start.webp",
+        "movement": "/assets/workouts/ex-legs-07-wall-sit/movement.webp",
+        "finish": "/assets/workouts/ex-legs-07-wall-sit/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Wall Sit",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-legs-08-leg-press-mach",
+      "name": "Leg Press Machine",
+      "category": "Legs",
+      "images": {
+        "start": "/assets/workouts/ex-legs-08-leg-press-mach/start.webp",
+        "movement": "/assets/workouts/ex-legs-08-leg-press-mach/movement.webp",
+        "finish": "/assets/workouts/ex-legs-08-leg-press-mach/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Leg Press Machine",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-legs-09-leg-extension-",
+      "name": "Leg Extension Machine",
+      "category": "Legs",
+      "images": {
+        "start": "/assets/workouts/ex-legs-09-leg-extension-/start.webp",
+        "movement": "/assets/workouts/ex-legs-09-leg-extension-/movement.webp",
+        "finish": "/assets/workouts/ex-legs-09-leg-extension-/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Leg Extension Machine",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-legs-10-seated-leg-cur",
+      "name": "Seated Leg Curl",
+      "category": "Legs",
+      "images": {
+        "start": "/assets/workouts/ex-legs-10-seated-leg-cur/start.webp",
+        "movement": "/assets/workouts/ex-legs-10-seated-leg-cur/movement.webp",
+        "finish": "/assets/workouts/ex-legs-10-seated-leg-cur/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Seated Leg Curl",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-legs-11-lying-leg-curl",
+      "name": "Lying Leg Curl",
+      "category": "Legs",
+      "images": {
+        "start": "/assets/workouts/ex-legs-11-lying-leg-curl/start.webp",
+        "movement": "/assets/workouts/ex-legs-11-lying-leg-curl/movement.webp",
+        "finish": "/assets/workouts/ex-legs-11-lying-leg-curl/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Lying Leg Curl",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-legs-12-romanian-deadl",
+      "name": "Romanian Deadlift",
+      "category": "Legs",
+      "images": {
+        "start": "/assets/workouts/ex-legs-12-romanian-deadl/start.webp",
+        "movement": "/assets/workouts/ex-legs-12-romanian-deadl/movement.webp",
+        "finish": "/assets/workouts/ex-legs-12-romanian-deadl/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Romanian Deadlift",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-legs-13-single-leg-rom",
+      "name": "Single-Leg Romanian Deadlift",
+      "category": "Legs",
+      "images": {
+        "start": "/assets/workouts/ex-legs-13-single-leg-rom/start.webp",
+        "movement": "/assets/workouts/ex-legs-13-single-leg-rom/movement.webp",
+        "finish": "/assets/workouts/ex-legs-13-single-leg-rom/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Single-Leg Romanian Deadlift",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-legs-14-dumbbell-walki",
+      "name": "Dumbbell Walking Lunges",
+      "category": "Legs",
+      "images": {
+        "start": "/assets/workouts/ex-legs-14-dumbbell-walki/start.webp",
+        "movement": "/assets/workouts/ex-legs-14-dumbbell-walki/movement.webp",
+        "finish": "/assets/workouts/ex-legs-14-dumbbell-walki/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Dumbbell Walking Lunges",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-legs-15-reverse-lunges",
+      "name": "Reverse Lunges",
+      "category": "Legs",
+      "images": {
+        "start": "/assets/workouts/ex-legs-15-reverse-lunges/start.webp",
+        "movement": "/assets/workouts/ex-legs-15-reverse-lunges/movement.webp",
+        "finish": "/assets/workouts/ex-legs-15-reverse-lunges/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Reverse Lunges",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-legs-16-lateral-side-l",
+      "name": "Lateral Side Lunge",
+      "category": "Legs",
+      "images": {
+        "start": "/assets/workouts/ex-legs-16-lateral-side-l/start.webp",
+        "movement": "/assets/workouts/ex-legs-16-lateral-side-l/movement.webp",
+        "finish": "/assets/workouts/ex-legs-16-lateral-side-l/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Lateral Side Lunge",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-legs-17-step-up",
+      "name": "Step-Up",
+      "category": "Legs",
+      "images": {
+        "start": "/assets/workouts/ex-legs-17-step-up/start.webp",
+        "movement": "/assets/workouts/ex-legs-17-step-up/movement.webp",
+        "finish": "/assets/workouts/ex-legs-17-step-up/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Step-Up",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-legs-18-glute-bridge",
+      "name": "Glute Bridge",
+      "category": "Legs",
+      "images": {
+        "start": "/assets/workouts/ex-legs-18-glute-bridge/start.webp",
+        "movement": "/assets/workouts/ex-legs-18-glute-bridge/movement.webp",
+        "finish": "/assets/workouts/ex-legs-18-glute-bridge/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Glute Bridge",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-legs-19-standing-calf-",
+      "name": "Standing Calf Raise",
+      "category": "Legs",
+      "images": {
+        "start": "/assets/workouts/ex-legs-19-standing-calf-/start.webp",
+        "movement": "/assets/workouts/ex-legs-19-standing-calf-/movement.webp",
+        "finish": "/assets/workouts/ex-legs-19-standing-calf-/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Standing Calf Raise",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-legs-20-seated-calf-ra",
+      "name": "Seated Calf Raise",
+      "category": "Legs",
+      "images": {
+        "start": "/assets/workouts/ex-legs-20-seated-calf-ra/start.webp",
+        "movement": "/assets/workouts/ex-legs-20-seated-calf-ra/movement.webp",
+        "finish": "/assets/workouts/ex-legs-20-seated-calf-ra/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Seated Calf Raise",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-core-01-forearm-plank",
+      "name": "Forearm Plank",
+      "category": "Core",
+      "images": {
+        "start": "/assets/workouts/ex-core-01-forearm-plank/start.webp",
+        "movement": "/assets/workouts/ex-core-01-forearm-plank/movement.webp",
+        "finish": "/assets/workouts/ex-core-01-forearm-plank/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Forearm Plank",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-core-02-side-plank",
+      "name": "Side Plank",
+      "category": "Core",
+      "images": {
+        "start": "/assets/workouts/ex-core-02-side-plank/start.webp",
+        "movement": "/assets/workouts/ex-core-02-side-plank/movement.webp",
+        "finish": "/assets/workouts/ex-core-02-side-plank/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Side Plank",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-core-03-plank-shoulder",
+      "name": "Plank Shoulder Tap",
+      "category": "Core",
+      "images": {
+        "start": "/assets/workouts/ex-core-03-plank-shoulder/start.webp",
+        "movement": "/assets/workouts/ex-core-03-plank-shoulder/movement.webp",
+        "finish": "/assets/workouts/ex-core-03-plank-shoulder/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Plank Shoulder Tap",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-core-04-dead-bug",
+      "name": "Dead Bug",
+      "category": "Core",
+      "images": {
+        "start": "/assets/workouts/ex-core-04-dead-bug/start.webp",
+        "movement": "/assets/workouts/ex-core-04-dead-bug/movement.webp",
+        "finish": "/assets/workouts/ex-core-04-dead-bug/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Dead Bug",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-core-05-bird-dog",
+      "name": "Bird Dog",
+      "category": "Core",
+      "images": {
+        "start": "/assets/workouts/ex-core-05-bird-dog/start.webp",
+        "movement": "/assets/workouts/ex-core-05-bird-dog/movement.webp",
+        "finish": "/assets/workouts/ex-core-05-bird-dog/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Bird Dog",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-core-06-crunch",
+      "name": "Crunch",
+      "category": "Core",
+      "images": {
+        "start": "/assets/workouts/ex-core-06-crunch/start.webp",
+        "movement": "/assets/workouts/ex-core-06-crunch/movement.webp",
+        "finish": "/assets/workouts/ex-core-06-crunch/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Crunch",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-core-07-reverse-crunch",
+      "name": "Reverse Crunch",
+      "category": "Core",
+      "images": {
+        "start": "/assets/workouts/ex-core-07-reverse-crunch/start.webp",
+        "movement": "/assets/workouts/ex-core-07-reverse-crunch/movement.webp",
+        "finish": "/assets/workouts/ex-core-07-reverse-crunch/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Reverse Crunch",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-core-08-bicycle-crunch",
+      "name": "Bicycle Crunch",
+      "category": "Core",
+      "images": {
+        "start": "/assets/workouts/ex-core-08-bicycle-crunch/start.webp",
+        "movement": "/assets/workouts/ex-core-08-bicycle-crunch/movement.webp",
+        "finish": "/assets/workouts/ex-core-08-bicycle-crunch/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Bicycle Crunch",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-core-09-heel-touch",
+      "name": "Heel Touch",
+      "category": "Core",
+      "images": {
+        "start": "/assets/workouts/ex-core-09-heel-touch/start.webp",
+        "movement": "/assets/workouts/ex-core-09-heel-touch/movement.webp",
+        "finish": "/assets/workouts/ex-core-09-heel-touch/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Heel Touch",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-core-10-mountain-climb",
+      "name": "Mountain Climber",
+      "category": "Core",
+      "images": {
+        "start": "/assets/workouts/ex-core-10-mountain-climb/start.webp",
+        "movement": "/assets/workouts/ex-core-10-mountain-climb/movement.webp",
+        "finish": "/assets/workouts/ex-core-10-mountain-climb/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Mountain Climber",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-core-11-lying-leg-rais",
+      "name": "Lying Leg Raise",
+      "category": "Core",
+      "images": {
+        "start": "/assets/workouts/ex-core-11-lying-leg-rais/start.webp",
+        "movement": "/assets/workouts/ex-core-11-lying-leg-rais/movement.webp",
+        "finish": "/assets/workouts/ex-core-11-lying-leg-rais/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Lying Leg Raise",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-core-12-bent-knee-leg-",
+      "name": "Bent-Knee Leg Raise",
+      "category": "Core",
+      "images": {
+        "start": "/assets/workouts/ex-core-12-bent-knee-leg-/start.webp",
+        "movement": "/assets/workouts/ex-core-12-bent-knee-leg-/movement.webp",
+        "finish": "/assets/workouts/ex-core-12-bent-knee-leg-/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Bent-Knee Leg Raise",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-core-13-hanging-knee-r",
+      "name": "Hanging Knee Raise",
+      "category": "Core",
+      "images": {
+        "start": "/assets/workouts/ex-core-13-hanging-knee-r/start.webp",
+        "movement": "/assets/workouts/ex-core-13-hanging-knee-r/movement.webp",
+        "finish": "/assets/workouts/ex-core-13-hanging-knee-r/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Hanging Knee Raise",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-core-14-russian-twist",
+      "name": "Russian Twist",
+      "category": "Core",
+      "images": {
+        "start": "/assets/workouts/ex-core-14-russian-twist/start.webp",
+        "movement": "/assets/workouts/ex-core-14-russian-twist/movement.webp",
+        "finish": "/assets/workouts/ex-core-14-russian-twist/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Russian Twist",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-core-15-pallof-press",
+      "name": "Pallof Press",
+      "category": "Core",
+      "images": {
+        "start": "/assets/workouts/ex-core-15-pallof-press/start.webp",
+        "movement": "/assets/workouts/ex-core-15-pallof-press/movement.webp",
+        "finish": "/assets/workouts/ex-core-15-pallof-press/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Pallof Press",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-core-16-stability-ball",
+      "name": "Stability Ball Crunch",
+      "category": "Core",
+      "images": {
+        "start": "/assets/workouts/ex-core-16-stability-ball/start.webp",
+        "movement": "/assets/workouts/ex-core-16-stability-ball/movement.webp",
+        "finish": "/assets/workouts/ex-core-16-stability-ball/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Stability Ball Crunch",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-core-17-hollow-body-ho",
+      "name": "Hollow Body Hold",
+      "category": "Core",
+      "images": {
+        "start": "/assets/workouts/ex-core-17-hollow-body-ho/start.webp",
+        "movement": "/assets/workouts/ex-core-17-hollow-body-ho/movement.webp",
+        "finish": "/assets/workouts/ex-core-17-hollow-body-ho/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Hollow Body Hold",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-core-18-ab-wheel-rollo",
+      "name": "Ab Wheel Rollout (Kneeling)",
+      "category": "Core",
+      "images": {
+        "start": "/assets/workouts/ex-core-18-ab-wheel-rollo/start.webp",
+        "movement": "/assets/workouts/ex-core-18-ab-wheel-rollo/movement.webp",
+        "finish": "/assets/workouts/ex-core-18-ab-wheel-rollo/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Ab Wheel Rollout (Kneeling)",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-core-19-flutter-kicks",
+      "name": "Flutter Kicks",
+      "category": "Core",
+      "images": {
+        "start": "/assets/workouts/ex-core-19-flutter-kicks/start.webp",
+        "movement": "/assets/workouts/ex-core-19-flutter-kicks/movement.webp",
+        "finish": "/assets/workouts/ex-core-19-flutter-kicks/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Flutter Kicks",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-core-20-bear-crawl-hol",
+      "name": "Bear Crawl Hold",
+      "category": "Core",
+      "images": {
+        "start": "/assets/workouts/ex-core-20-bear-crawl-hol/start.webp",
+        "movement": "/assets/workouts/ex-core-20-bear-crawl-hol/movement.webp",
+        "finish": "/assets/workouts/ex-core-20-bear-crawl-hol/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Bear Crawl Hold",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-cardio-01-casual-walking",
+      "name": "Casual Walking",
+      "category": "Cardio",
+      "images": {
+        "start": "/assets/workouts/ex-cardio-01-casual-walking/start.webp",
+        "movement": "/assets/workouts/ex-cardio-01-casual-walking/movement.webp",
+        "finish": "/assets/workouts/ex-cardio-01-casual-walking/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Casual Walking",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-cardio-02-brisk-walking",
+      "name": "Brisk Walking",
+      "category": "Cardio",
+      "images": {
+        "start": "/assets/workouts/ex-cardio-02-brisk-walking/start.webp",
+        "movement": "/assets/workouts/ex-cardio-02-brisk-walking/movement.webp",
+        "finish": "/assets/workouts/ex-cardio-02-brisk-walking/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Brisk Walking",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-cardio-03-incline-treadm",
+      "name": "Incline Treadmill Walking",
+      "category": "Cardio",
+      "images": {
+        "start": "/assets/workouts/ex-cardio-03-incline-treadm/start.webp",
+        "movement": "/assets/workouts/ex-cardio-03-incline-treadm/movement.webp",
+        "finish": "/assets/workouts/ex-cardio-03-incline-treadm/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Incline Treadmill Walking",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-cardio-04-light-jogging",
+      "name": "Light Jogging",
+      "category": "Cardio",
+      "images": {
+        "start": "/assets/workouts/ex-cardio-04-light-jogging/start.webp",
+        "movement": "/assets/workouts/ex-cardio-04-light-jogging/movement.webp",
+        "finish": "/assets/workouts/ex-cardio-04-light-jogging/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Light Jogging",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-cardio-05-steady-state-j",
+      "name": "Steady-State Jogging",
+      "category": "Cardio",
+      "images": {
+        "start": "/assets/workouts/ex-cardio-05-steady-state-j/start.webp",
+        "movement": "/assets/workouts/ex-cardio-05-steady-state-j/movement.webp",
+        "finish": "/assets/workouts/ex-cardio-05-steady-state-j/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Steady-State Jogging",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-cardio-06-interval-walk-",
+      "name": "Interval Walk-Jog",
+      "category": "Cardio",
+      "images": {
+        "start": "/assets/workouts/ex-cardio-06-interval-walk-/start.webp",
+        "movement": "/assets/workouts/ex-cardio-06-interval-walk-/movement.webp",
+        "finish": "/assets/workouts/ex-cardio-06-interval-walk-/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Interval Walk-Jog",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-cardio-07-stationary-cyc",
+      "name": "Stationary Cycling",
+      "category": "Cardio",
+      "images": {
+        "start": "/assets/workouts/ex-cardio-07-stationary-cyc/start.webp",
+        "movement": "/assets/workouts/ex-cardio-07-stationary-cyc/movement.webp",
+        "finish": "/assets/workouts/ex-cardio-07-stationary-cyc/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Stationary Cycling",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-cardio-08-outdoor-cyclin",
+      "name": "Outdoor Cycling",
+      "category": "Cardio",
+      "images": {
+        "start": "/assets/workouts/ex-cardio-08-outdoor-cyclin/start.webp",
+        "movement": "/assets/workouts/ex-cardio-08-outdoor-cyclin/movement.webp",
+        "finish": "/assets/workouts/ex-cardio-08-outdoor-cyclin/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Outdoor Cycling",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-cardio-09-elliptical-tra",
+      "name": "Elliptical Trainer",
+      "category": "Cardio",
+      "images": {
+        "start": "/assets/workouts/ex-cardio-09-elliptical-tra/start.webp",
+        "movement": "/assets/workouts/ex-cardio-09-elliptical-tra/movement.webp",
+        "finish": "/assets/workouts/ex-cardio-09-elliptical-tra/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Elliptical Trainer",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-cardio-10-rowing-machine",
+      "name": "Rowing Machine Cardio",
+      "category": "Cardio",
+      "images": {
+        "start": "/assets/workouts/ex-cardio-10-rowing-machine/start.webp",
+        "movement": "/assets/workouts/ex-cardio-10-rowing-machine/movement.webp",
+        "finish": "/assets/workouts/ex-cardio-10-rowing-machine/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Rowing Machine Cardio",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-cardio-11-swimming-laps",
+      "name": "Swimming Laps",
+      "category": "Cardio",
+      "images": {
+        "start": "/assets/workouts/ex-cardio-11-swimming-laps/start.webp",
+        "movement": "/assets/workouts/ex-cardio-11-swimming-laps/movement.webp",
+        "finish": "/assets/workouts/ex-cardio-11-swimming-laps/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Swimming Laps",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-cardio-12-low-impact-ste",
+      "name": "Low-Impact Step Touch",
+      "category": "Cardio",
+      "images": {
+        "start": "/assets/workouts/ex-cardio-12-low-impact-ste/start.webp",
+        "movement": "/assets/workouts/ex-cardio-12-low-impact-ste/movement.webp",
+        "finish": "/assets/workouts/ex-cardio-12-low-impact-ste/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Low-Impact Step Touch",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-cardio-13-dance-cardio",
+      "name": "Dance Cardio",
+      "category": "Cardio",
+      "images": {
+        "start": "/assets/workouts/ex-cardio-13-dance-cardio/start.webp",
+        "movement": "/assets/workouts/ex-cardio-13-dance-cardio/movement.webp",
+        "finish": "/assets/workouts/ex-cardio-13-dance-cardio/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Dance Cardio",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-cardio-14-marching-in-pl",
+      "name": "Marching in Place",
+      "category": "Cardio",
+      "images": {
+        "start": "/assets/workouts/ex-cardio-14-marching-in-pl/start.webp",
+        "movement": "/assets/workouts/ex-cardio-14-marching-in-pl/movement.webp",
+        "finish": "/assets/workouts/ex-cardio-14-marching-in-pl/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Marching in Place",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-cardio-15-shadow-boxing",
+      "name": "Shadow Boxing",
+      "category": "Cardio",
+      "images": {
+        "start": "/assets/workouts/ex-cardio-15-shadow-boxing/start.webp",
+        "movement": "/assets/workouts/ex-cardio-15-shadow-boxing/movement.webp",
+        "finish": "/assets/workouts/ex-cardio-15-shadow-boxing/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Shadow Boxing",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-cardio-16-stair-climbing",
+      "name": "Stair Climbing",
+      "category": "Cardio",
+      "images": {
+        "start": "/assets/workouts/ex-cardio-16-stair-climbing/start.webp",
+        "movement": "/assets/workouts/ex-cardio-16-stair-climbing/movement.webp",
+        "finish": "/assets/workouts/ex-cardio-16-stair-climbing/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Stair Climbing",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-cardio-17-low-impact-aer",
+      "name": "Low-Impact Aerobic Flow",
+      "category": "Cardio",
+      "images": {
+        "start": "/assets/workouts/ex-cardio-17-low-impact-aer/start.webp",
+        "movement": "/assets/workouts/ex-cardio-17-low-impact-aer/movement.webp",
+        "finish": "/assets/workouts/ex-cardio-17-low-impact-aer/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Low-Impact Aerobic Flow",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-cardio-18-jumping-jacks",
+      "name": "Jumping Jacks",
+      "category": "Cardio",
+      "images": {
+        "start": "/assets/workouts/ex-cardio-18-jumping-jacks/start.webp",
+        "movement": "/assets/workouts/ex-cardio-18-jumping-jacks/movement.webp",
+        "finish": "/assets/workouts/ex-cardio-18-jumping-jacks/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Jumping Jacks",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-cardio-19-high-knee-marc",
+      "name": "High-Knee March",
+      "category": "Cardio",
+      "images": {
+        "start": "/assets/workouts/ex-cardio-19-high-knee-marc/start.webp",
+        "movement": "/assets/workouts/ex-cardio-19-high-knee-marc/movement.webp",
+        "finish": "/assets/workouts/ex-cardio-19-high-knee-marc/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan High-Knee March",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-cardio-20-jump-rope-basi",
+      "name": "Jump Rope (Basic Bounce)",
+      "category": "Cardio",
+      "images": {
+        "start": "/assets/workouts/ex-cardio-20-jump-rope-basi/start.webp",
+        "movement": "/assets/workouts/ex-cardio-20-jump-rope-basi/movement.webp",
+        "finish": "/assets/workouts/ex-cardio-20-jump-rope-basi/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Jump Rope (Basic Bounce)",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-mobility-01-cat-cow-stretc",
+      "name": "Cat-Cow Stretch",
+      "category": "Mobility",
+      "images": {
+        "start": "/assets/workouts/ex-mobility-01-cat-cow-stretc/start.webp",
+        "movement": "/assets/workouts/ex-mobility-01-cat-cow-stretc/movement.webp",
+        "finish": "/assets/workouts/ex-mobility-01-cat-cow-stretc/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Cat-Cow Stretch",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-mobility-02-child-s-pose",
+      "name": "Child's Pose",
+      "category": "Mobility",
+      "images": {
+        "start": "/assets/workouts/ex-mobility-02-child-s-pose/start.webp",
+        "movement": "/assets/workouts/ex-mobility-02-child-s-pose/movement.webp",
+        "finish": "/assets/workouts/ex-mobility-02-child-s-pose/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Child's Pose",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-mobility-03-thoracic-spine",
+      "name": "Thoracic Spine Rotation",
+      "category": "Mobility",
+      "images": {
+        "start": "/assets/workouts/ex-mobility-03-thoracic-spine/start.webp",
+        "movement": "/assets/workouts/ex-mobility-03-thoracic-spine/movement.webp",
+        "finish": "/assets/workouts/ex-mobility-03-thoracic-spine/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Thoracic Spine Rotation",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-mobility-04-open-book-stre",
+      "name": "Open Book Stretch",
+      "category": "Mobility",
+      "images": {
+        "start": "/assets/workouts/ex-mobility-04-open-book-stre/start.webp",
+        "movement": "/assets/workouts/ex-mobility-04-open-book-stre/movement.webp",
+        "finish": "/assets/workouts/ex-mobility-04-open-book-stre/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Open Book Stretch",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-mobility-05-wall-slides",
+      "name": "Wall Slides",
+      "category": "Mobility",
+      "images": {
+        "start": "/assets/workouts/ex-mobility-05-wall-slides/start.webp",
+        "movement": "/assets/workouts/ex-mobility-05-wall-slides/movement.webp",
+        "finish": "/assets/workouts/ex-mobility-05-wall-slides/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Wall Slides",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-mobility-06-shoulder-circl",
+      "name": "Shoulder Circles",
+      "category": "Mobility",
+      "images": {
+        "start": "/assets/workouts/ex-mobility-06-shoulder-circl/start.webp",
+        "movement": "/assets/workouts/ex-mobility-06-shoulder-circl/movement.webp",
+        "finish": "/assets/workouts/ex-mobility-06-shoulder-circl/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Shoulder Circles",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-mobility-07-arm-cross-body",
+      "name": "Arm Cross-Body Stretch",
+      "category": "Mobility",
+      "images": {
+        "start": "/assets/workouts/ex-mobility-07-arm-cross-body/start.webp",
+        "movement": "/assets/workouts/ex-mobility-07-arm-cross-body/movement.webp",
+        "finish": "/assets/workouts/ex-mobility-07-arm-cross-body/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Arm Cross-Body Stretch",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-mobility-08-doorway-chest-",
+      "name": "Doorway Chest Stretch",
+      "category": "Mobility",
+      "images": {
+        "start": "/assets/workouts/ex-mobility-08-doorway-chest-/start.webp",
+        "movement": "/assets/workouts/ex-mobility-08-doorway-chest-/movement.webp",
+        "finish": "/assets/workouts/ex-mobility-08-doorway-chest-/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Doorway Chest Stretch",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-mobility-09-overhead-trice",
+      "name": "Overhead Triceps Stretch",
+      "category": "Mobility",
+      "images": {
+        "start": "/assets/workouts/ex-mobility-09-overhead-trice/start.webp",
+        "movement": "/assets/workouts/ex-mobility-09-overhead-trice/movement.webp",
+        "finish": "/assets/workouts/ex-mobility-09-overhead-trice/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Overhead Triceps Stretch",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-mobility-10-wrist-forearm-",
+      "name": "Wrist & Forearm Flexor Stretch",
+      "category": "Mobility",
+      "images": {
+        "start": "/assets/workouts/ex-mobility-10-wrist-forearm-/start.webp",
+        "movement": "/assets/workouts/ex-mobility-10-wrist-forearm-/movement.webp",
+        "finish": "/assets/workouts/ex-mobility-10-wrist-forearm-/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Wrist & Forearm Flexor Stretch",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-mobility-11-kneeling-hip-f",
+      "name": "Kneeling Hip Flexor Stretch",
+      "category": "Mobility",
+      "images": {
+        "start": "/assets/workouts/ex-mobility-11-kneeling-hip-f/start.webp",
+        "movement": "/assets/workouts/ex-mobility-11-kneeling-hip-f/movement.webp",
+        "finish": "/assets/workouts/ex-mobility-11-kneeling-hip-f/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Kneeling Hip Flexor Stretch",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-mobility-12-90-90-hip-rota",
+      "name": "90/90 Hip Rotation",
+      "category": "Mobility",
+      "images": {
+        "start": "/assets/workouts/ex-mobility-12-90-90-hip-rota/start.webp",
+        "movement": "/assets/workouts/ex-mobility-12-90-90-hip-rota/movement.webp",
+        "finish": "/assets/workouts/ex-mobility-12-90-90-hip-rota/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan 90/90 Hip Rotation",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-mobility-13-butterfly-groi",
+      "name": "Butterfly Groin Stretch",
+      "category": "Mobility",
+      "images": {
+        "start": "/assets/workouts/ex-mobility-13-butterfly-groi/start.webp",
+        "movement": "/assets/workouts/ex-mobility-13-butterfly-groi/movement.webp",
+        "finish": "/assets/workouts/ex-mobility-13-butterfly-groi/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Butterfly Groin Stretch",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-mobility-14-world-s-greate",
+      "name": "World's Greatest Stretch",
+      "category": "Mobility",
+      "images": {
+        "start": "/assets/workouts/ex-mobility-14-world-s-greate/start.webp",
+        "movement": "/assets/workouts/ex-mobility-14-world-s-greate/movement.webp",
+        "finish": "/assets/workouts/ex-mobility-14-world-s-greate/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan World's Greatest Stretch",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-mobility-15-deep-squat-mob",
+      "name": "Deep Squat Mobility Hold",
+      "category": "Mobility",
+      "images": {
+        "start": "/assets/workouts/ex-mobility-15-deep-squat-mob/start.webp",
+        "movement": "/assets/workouts/ex-mobility-15-deep-squat-mob/movement.webp",
+        "finish": "/assets/workouts/ex-mobility-15-deep-squat-mob/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Deep Squat Mobility Hold",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-mobility-16-ankle-mobility",
+      "name": "Ankle Mobility Rocks",
+      "category": "Mobility",
+      "images": {
+        "start": "/assets/workouts/ex-mobility-16-ankle-mobility/start.webp",
+        "movement": "/assets/workouts/ex-mobility-16-ankle-mobility/movement.webp",
+        "finish": "/assets/workouts/ex-mobility-16-ankle-mobility/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Ankle Mobility Rocks",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-mobility-17-standing-hamst",
+      "name": "Standing Hamstring Stretch",
+      "category": "Mobility",
+      "images": {
+        "start": "/assets/workouts/ex-mobility-17-standing-hamst/start.webp",
+        "movement": "/assets/workouts/ex-mobility-17-standing-hamst/movement.webp",
+        "finish": "/assets/workouts/ex-mobility-17-standing-hamst/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Standing Hamstring Stretch",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-mobility-18-seated-figure-",
+      "name": "Seated Figure-Four Stretch",
+      "category": "Mobility",
+      "images": {
+        "start": "/assets/workouts/ex-mobility-18-seated-figure-/start.webp",
+        "movement": "/assets/workouts/ex-mobility-18-seated-figure-/movement.webp",
+        "finish": "/assets/workouts/ex-mobility-18-seated-figure-/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Seated Figure-Four Stretch",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-mobility-19-quad-standing-",
+      "name": "Quad Standing Stretch",
+      "category": "Mobility",
+      "images": {
+        "start": "/assets/workouts/ex-mobility-19-quad-standing-/start.webp",
+        "movement": "/assets/workouts/ex-mobility-19-quad-standing-/movement.webp",
+        "finish": "/assets/workouts/ex-mobility-19-quad-standing-/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Quad Standing Stretch",
+      "status": "pending-reviewed-assets"
+    },
+    {
+      "exerciseId": "ex-mobility-20-calf-wall-stre",
+      "name": "Calf Wall Stretch",
+      "category": "Mobility",
+      "images": {
+        "start": "/assets/workouts/ex-mobility-20-calf-wall-stre/start.webp",
+        "movement": "/assets/workouts/ex-mobility-20-calf-wall-stre/movement.webp",
+        "finish": "/assets/workouts/ex-mobility-20-calf-wall-stre/finish.webp"
+      },
+      "altText": "Tiga tahap demonstrasi gerakan Calf Wall Stretch",
+      "status": "pending-reviewed-assets"
+    }
+  ]
+}
