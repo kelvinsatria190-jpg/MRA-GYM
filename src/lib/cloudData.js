@@ -54,4 +54,3 @@ function cleanAppData(state) {
 
                                                                                           if (error) throw error;
                                                                                           }
-                                                                                          

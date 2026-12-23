@@ -1,3 +1,4 @@
+import { useSupabaseMraAuth } from './lib/useSupabaseMraAuth';
 import React, { useState, useEffect, useMemo, useRef, useId, useCallback, Component } from 'react';
 import {
   Home, Shield, Dumbbell, ScrollText, Swords, Package, Trophy, History,
@@ -31,6 +32,29 @@ const DASHBOARD_HERO_IMAGE_PATH = '/assets/brand/dashboard-reference.webp';
 
 // Non-destructive v7.0 migration: legacy stores are backed up and never deleted.
 const STORAGE_KEY = 'mra_gym_v70';
+
+const GUEST_STORAGE_KEY = `${STORAGE_KEY}_guest`;
+
+function getStateStorageKey(state) {
+  const profile = state?.profile || {};
+  const email = String(profile.email || '').trim().toLowerCase();
+
+  if (profile.isGuest || email === 'guest@mragym.local') {
+    return GUEST_STORAGE_KEY;
+  }
+
+  const userId = String(profile.userId || '');
+  if (userId && !userId.startsWith('mra-u-')) {
+    return `${STORAGE_KEY}_user_${userId}`;
+  }
+
+  if (email) {
+    return `${STORAGE_KEY}_email_${encodeURIComponent(email)}`;
+  }
+
+  return null;
+}
+
 const MIGRATION_BACKUP_PREFIX = 'mra_gym_v70_backup_';
 const LEGACY_KEYS = [
   'mra_gym_v68',
@@ -1920,6 +1944,17 @@ function mergeWithDefaults(parsed) {
 }
 
 function loadSavedState() {
+  const guestRaw = safeStorageGet(GUEST_STORAGE_KEY);
+  if (guestRaw) {
+    try {
+      const guestState = mergeWithDefaults(JSON.parse(guestRaw));
+      const guestEmail = String(guestState?.profile?.email || '').toLowerCase();
+      if (guestState?.profile?.isGuest || guestEmail === 'guest@mragym.local') {
+        return { state: guestState, migratedFrom: null };
+      }
+    } catch { /* lanjutkan pemulihan */ }
+  }
+
   const raw = safeStorageGet(STORAGE_KEY);
   if (raw) {
     try { return { state: mergeWithDefaults(JSON.parse(raw)), migratedFrom: null }; } catch { /* recover from retained legacy backup below */ }
@@ -2094,12 +2129,6 @@ class AppErrorBoundary extends Component {
             <p className="text-xs opacity-75 leading-relaxed">{this.state.message}</p>
             <div className="flex gap-2 justify-center">
               <button onClick={() => window.location.reload()} className="px-4 py-2 rounded-xl bg-sky-500 text-white text-xs font-bold">Muat Ulang</button>
-              <button
-                onClick={() => { safeStorageRemove(STORAGE_KEY); window.location.reload(); }}
-                className="px-4 py-2 rounded-xl bg-rose-500/20 border border-rose-500/40 text-rose-400 text-xs font-semibold"
-              >
-                Reset Cache v{APP_VERSION}
-              </button>
             </div>
           </div>
         </div>
@@ -3279,28 +3308,102 @@ function AuthScreen({ hasExistingAccount, savedEmail, onLogin, onRegister, theme
   const [rememberEmail, setRememberEmail] = useState(Boolean(savedEmail));
   const [err, setErr] = useState('');
   const [infoMsg, setInfoMsg] = useState('');
+  const [busy, setBusy] = useState(false);
 
-  const handleSubmit = (e) => {
+
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    setErr(''); setInfoMsg('');
+    if (busy) return;
+
+    setErr('');
+    setInfoMsg('');
+
     const cleanEmail = email.trim().toLowerCase();
+
     if (!cleanEmail || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(cleanEmail)) {
-      setErr('Masukkan alamat email yang valid (contoh: nama@email.com).'); return;
+      setErr('Masukkan alamat email yang valid.');
+      return;
     }
-    if (password.length < 6) {
-      setErr('Kata sandi minimal 6 karakter.'); return;
-    }
+
     if (mode === 'register') {
-      if (!name.trim()) { setErr('Nama tampilan wajib diisi.'); return; }
-      if (password !== confirmPw) { setErr('Konfirmasi kata sandi tidak cocok.'); return; }
-      if (rememberEmail) safeStorageSet(REMEMBER_EMAIL_KEY, cleanEmail);
-      else safeStorageRemove(REMEMBER_EMAIL_KEY);
-      onRegister({ name: name.trim(), email: cleanEmail, passwordHash: simpleLocalHash(password) });
-    } else {
-      const ok = onLogin({ email: cleanEmail, passwordHash: simpleLocalHash(password), rememberEmail });
-      if (!ok) setErr('Email atau kata sandi tidak cocok dengan akun lokal perangkat ini.');
+      if (password.length < 6) {
+        setErr('Kata sandi minimal 6 karakter.');
+        return;
+      }
+
+      if (!name.trim()) {
+        setErr('Nama tampilan wajib diisi.');
+        return;
+      }
+
+      if (password !== confirmPw) {
+        setErr('Konfirmasi kata sandi tidak cocok.');
+        return;
+      }
+
+      setBusy(true);
+      try {
+        const result = await onRegister({
+          name: name.trim(),
+          email: cleanEmail,
+          password,
+        });
+
+        if (result?.cancelled) {
+          setInfoMsg('Proses registrasi dibatalkan. Silakan coba kembali.');
+          return;
+        }
+
+        if (rememberEmail) {
+          safeStorageSet(REMEMBER_EMAIL_KEY, cleanEmail);
+        } else {
+          safeStorageRemove(REMEMBER_EMAIL_KEY);
+        }
+
+        if (result?.needsEmailConfirmation) {
+          setInfoMsg(
+            'Akun berhasil dibuat. Silakan periksa email untuk konfirmasi, kemudian masuk kembali.'
+          );
+        }
+      } catch (error) {
+        setErr(error?.message || 'Registrasi gagal. Silakan coba lagi.');
+      } finally {
+        setBusy(false);
+      }
+
+      return;
+    }
+
+    if (!password) {
+      setErr('Masukkan kata sandi.');
+      return;
+    }
+
+    setBusy(true);
+    try {
+      const loginResult = await onLogin({
+        email: cleanEmail,
+        password,
+        rememberEmail,
+      });
+
+      if (loginResult === false) {
+        setInfoMsg('Proses login dibatalkan. Silakan coba masuk kembali.');
+        return;
+      }
+
+      if (rememberEmail) {
+        safeStorageSet(REMEMBER_EMAIL_KEY, cleanEmail);
+      } else {
+        safeStorageRemove(REMEMBER_EMAIL_KEY);
+      }
+    } catch (error) {
+      setErr(error?.message || 'Login gagal. Periksa email dan kata sandi.');
+    } finally {
+      setBusy(false);
     }
   };
+
 
   return (
     <div className="min-h-screen flex items-center justify-center p-4 relative overflow-hidden">
@@ -3315,8 +3418,8 @@ function AuthScreen({ hasExistingAccount, savedEmail, onLogin, onRegister, theme
           <MraGymLogo size={68} animated theme={theme} />
           <h1 className="font-display text-xl sm:text-2xl font-extrabold tracking-[0.16em] mra-text mt-1">{APP_NAME}</h1>
           <p className="font-display text-[10px] tracking-[0.26em] font-semibold" style={{ color: 'var(--accent-primary)' }}>{APP_TAGLINE}</p>
-          <p className="text-[11px] mra-text-muted">by {APP_DEVELOPER} • v{APP_VERSION} • Akun lokal di perangkat</p>
-          <p className="text-[10px] mra-text-muted max-w-xs">Data tidak tersinkron ke server. Hash kata sandi lokal bukan pengganti autentikasi produksi.</p>
+          <p className="text-[11px] mra-text-muted">by {APP_DEVELOPER} • v{APP_VERSION} • Akun cloud & lokal</p>
+          <p className="text-[10px] mra-text-muted max-w-xs">Akun terdaftar menggunakan Supabase Auth. Akun tamu tetap menggunakan penyimpanan lokal.</p>
         </div>
 
         <div className="grid grid-cols-2 gap-1 p-1 rounded-2xl mra-surface-sub">
@@ -3373,17 +3476,43 @@ function AuthScreen({ hasExistingAccount, savedEmail, onLogin, onRegister, theme
           {err && <div className="p-2.5 rounded-xl text-[11px] border" style={{ background: 'var(--danger-soft)', borderColor: 'var(--danger)', color: 'var(--danger)' }}>{err}</div>}
           {infoMsg && <div className="p-2.5 rounded-xl text-[11px] border" style={{ background: 'var(--accent-soft)', borderColor: 'var(--accent-border)', color: 'var(--text-primary)' }}>{infoMsg}</div>}
 
-          <button type="submit" className="w-full mra-btn-primary py-3 rounded-xl text-xs font-display font-bold tracking-wider">
+          <button type="submit" disabled={busy} className="w-full mra-btn-primary py-3 rounded-xl text-xs font-display font-bold tracking-wider">
             {mode === 'login' ? `MASUK KE ${APP_NAME}` : 'MULAI PERJALANAN BARU'}
           </button>
         </form>
 
         <div className="pt-2 border-t mra-border-top text-center space-y-2">
-          <button type="button" onClick={() => onRegister({ name: 'Athlete', email: 'guest@mragym.local', passwordHash: '' })} className="w-full mra-btn-ghost py-2.5 rounded-xl text-xs font-medium">
-            Lanjutkan sebagai Tamu (Cepat)
-          </button>
+            <button
+              type="button"
+              disabled={busy}
+              onClick={async () => {
+                if (busy) return;
+                setBusy(true);
+                setErr('');
+                setInfoMsg('');
+
+                try {
+                  const result = await onRegister({
+                    name: 'Athlete',
+                    email: 'guest@mragym.local',
+                    password: '',
+                  });
+
+                  if (result?.cancelled) {
+                    setInfoMsg('Proses masuk sebagai tamu dibatalkan.');
+                  }
+                } catch (error) {
+                  setErr(error?.message || 'Gagal masuk sebagai tamu.');
+                } finally {
+                  setBusy(false);
+                }
+              }}
+              className="w-full mra-btn-ghost py-2.5 rounded-xl text-xs font-medium disabled:opacity-50"
+            >
+              {busy ? 'Memproses...' : 'Lanjutkan sebagai Tamu (Cepat)'}
+            </button>
           <p className="text-[10px] mra-text-muted leading-relaxed">
-            Seluruh data tersimpan privat di perangkat ini. Kata sandi di-hash lokal dan tidak dikirim ke server eksternal.
+            Data akun cloud disimpan dengan pembatasan akses per pengguna. Akun tamu tersimpan di perangkat ini.
           </p>
         </div>
       </div>
@@ -6230,6 +6359,20 @@ function MraGymApp() {
     setToast({ text, tone, id: Date.now() });
   }, []);
 
+  const {
+    authReady,
+    handleRegister,
+    handleLogin,
+    handleLogout,
+  } = useSupabaseMraAuth({
+    state,
+    setState,
+    createInitialState,
+    mergeWithDefaults,
+    showToast,
+  });
+
+
   useEffect(() => {
     if (!toast) return undefined;
     const t = setTimeout(() => setToast(null), 3200);
@@ -6238,8 +6381,11 @@ function MraGymApp() {
 
   // Persist state safely
   useEffect(() => {
-    if (state) safeStorageSet(STORAGE_KEY, JSON.stringify(state));
-  }, [state]);
+    if (state) {
+    const storageKey = getStateStorageKey(state);
+    if (storageKey) safeStorageSet(storageKey, JSON.stringify(state));
+  }
+}, [state]);
 
   // Notify migration once
   useEffect(() => {
@@ -6323,22 +6469,10 @@ function MraGymApp() {
   }, []);
 
   // Core handlers
-  const handleRegister = ({ name, email, passwordHash }) => {
-    setState(createInitialState(name, email, passwordHash));
-    showToast(`Selamat datang di ${APP_NAME} v${APP_VERSION}, ${name}!`, 'success');
-  };
 
-  const handleLogin = ({ email, passwordHash, rememberEmail }) => {
-    if (!state) return false;
-    const savedEmail = (state.profile.email || '').toLowerCase();
-    const savedHash = state.profile.passwordHash || '';
-    const match = savedEmail === email && (!savedHash || savedHash === passwordHash);
-    if (!match) return false;
-    if (rememberEmail) safeStorageSet(REMEMBER_EMAIL_KEY, email);
-    else safeStorageRemove(REMEMBER_EMAIL_KEY);
-    setState({ ...state, isAuthenticated: true });
-    return true;
-  };
+  // Handler autentikasi dikelola oleh useSupabaseMraAuth.
+
+
 
   const handleToggleTheme = () => {
     setState((prev) => {
@@ -6686,8 +6820,23 @@ function MraGymApp() {
           <SettingsView
             state={state}
             onUpdateSettings={handleUpdateSettings}
-            onResetData={() => setConfirmState({ title: 'Reset Semua Data Lokal?', message: 'Seluruh progres, riwayat latihan, streak, dan profil di perangkat ini akan dihapus bersih.', danger: true, onConfirm: () => { safeStorageRemove(STORAGE_KEY); setState(null); setConfirmState(null); showToast('Data lokal berhasil direset.', 'info'); } })}
-            onLogout={() => setState((prev) => prev ? { ...prev, isAuthenticated: false } : prev)}
+            onResetData={() => setConfirmState({ title: 'Reset Semua Data Lokal?', message: 'Seluruh progres, riwayat latihan, streak, dan profil di perangkat ini akan dihapus bersih.', danger: true, onConfirm: () => { const activeKey = getStateStorageKey(state);
+if (activeKey) safeStorageRemove(activeKey);
+
+const legacyRaw = safeStorageGet(STORAGE_KEY);
+if (legacyRaw) {
+  try {
+    const legacyState = JSON.parse(legacyRaw);
+    const activeEmail = String(state?.profile?.email || '').trim().toLowerCase();
+    const legacyEmail = String(legacyState?.profile?.email || '').trim().toLowerCase();
+    if (activeEmail && activeEmail === legacyEmail) {
+      safeStorageRemove(STORAGE_KEY);
+    }
+  } catch {
+    // Abaikan data lama yang tidak valid.
+  }
+} setState(null); setConfirmState(null); showToast('Data lokal berhasil direset.', 'info'); } })}
+            onLogout={handleLogout}
             onOpenWhatsNew={() => setWhatsNewOpen(true)}
           />
         );
@@ -6697,6 +6846,15 @@ function MraGymApp() {
   };
 
   // Auth Gate
+
+  if (!authReady) {
+    return (
+      <div className="min-h-screen flex items-center justify-center">
+        <div className="mra-text-muted text-sm">Memeriksa sesi akun...</div>
+      </div>
+    );
+  }
+
   if (!state || !state.isAuthenticated) {
     return (
       <div className="min-h-screen mra-root">
